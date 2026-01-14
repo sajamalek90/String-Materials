@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript String Methods</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>JavaScript String Methods</h1>
+        <nav>
+            <ul>
+                <li><a href="#string-methods">String Methods</a></li>
+                <li><a href="#challenges">Challenges</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="string-methods">
+            <h2>String Manipulation Methods</h2>
+
+            <article>
+                <h3>String Methods</h3>
+                <p>JavaScript provides several methods to manipulate strings, such as <code>toUpperCase()</code>, <code>toLowerCase()</code>, and <code>substring()</code>.</p>
+                <pre><code>let str = "Hello, World!";
+console.log(str[1]); // "e"
+console.log(str[13]); // undefined
+
+console.log(str.charAt(1)); // "e"
+console.log(str.charAt(13)); // ""
+
+console.log(str.length); // 13
+
+str = " Hello, World! ";
+console.log(str.length); // 15
+console.log(str.trim()); // "Hello, World!"
+console.log(str.length); // 13
+
+str = "Hello, World!";
+console.log(str.toUpperCase()); // "HELLO, WORLD!"
+console.log(str.toLowerCase()); // "hello, world!"
+
+==================================================
+
+// indexOf(Value [Mandatory], Start [Optional] 0)
+console.log(str.indexOf("World")); // 7
+console.log(str.indexOf("World", 8)); // -1
+console.log(str.indexOf("o")); // 4
+
+// lastIndexOf(Value [Mandatory], Start [Optional] length)
+console.log(str.lastIndexOf("o")); // 8
+
+// slice(Start [Mandatory], End [Optional] Not include end)
+console.log(str.slice(2)); // "llo, World!"
+console.log(str.slice(2, 5)); // "llo"
+console.log(str.slice(-2)); // "d!"
+console.log(str.slice(-6, -2)); // "worl"
+
+// repeat(Times) => Es6
+console.log(str.repeat(3)); // "Hello, World! Hello, World! Hello, World!"
+
+// split(Separator [Optional], Limit [Optional])
+console.log(str.split()); // ["Hello World!"]
+console.log(str.split("")); // ["H", "e", "l", "l", "o", " ", "W", "o", "r", "l", "d", "!"]
+console.log(str.split("", 5)); // ["H", "e", "l", "l", "o"]
+
+===============================================================================================
+
+// substring(Start [Mandatory], End [Optional] Not include end)
+console.log(str.substring(0)); // "Hello, World!"
+console.log(str.substring(2, 6)); // "llo,"
+console.log(str.substring(6, 2)); // "llo,"
+console.log(str.substring(-10)); // "Hello, World!"
+console.log(str.substring(-10, 6)); // "Hello,"
+console.log(str.substring(str.length - 1)); // "!"
+
+// substr(Start [Mandatory], Characters to extract)
+console.log(str.substr(0)); // "Hello, World"
+console.log(str.substr(0, 6)); // "Hello,"
+console.log(str.substr(17)); // ""
+console.log(str.substr(-3)); // "ld!"
+console.log(str.substr(-6, 2)); // "Wo"
+
+// includes(Value [Mandatory], Start [Optional] 0) => Es6
+console.log(str.includes("World")); // true
+console.log(str.includes("Hello", 6)); // false
+
+// startsWith(Value [Mandatory], Start [Optional] 0) => Es6
+console.log(str.startsWith("H")); // true
+console.log(str.startsWith("H", 2)); // false
+console.log(str.startsWith("l", 2)); // true
+
+// endsWith(Value [Mandatory], Length [Optional] full length) => Es6
+console.log(str.endsWith("!")); // true
+console.log(str.endsWith("!", 2)); // false
+console.log(str.endsWith("l", 3)); // true</code></pre>
+            </article>
+        </section>
+
+        <section id="challenges">
+            <h2>String Challenges</h2>
+
+            <article class="challenge">
+                <h3>String Challenge</h3>
+                <p>Complete the following string manipulations:</p>
+                <pre><code style="color: black;">/* String Challenge:
+    - All Solutions Must Be In One Chain
+    - You Can Use Concatenate
+*/
+
+let a = "Elzero Web School";
+
+// Include This Methods In Your Solution [slice, charAt] 
+console.log(); // Zero
+
+// 8 H
+console.log(); // HHHHHHHH
+
+// Return Array
+console.log(); // [Elzero]
+
+// Use Only "substr" Method + Template Literals In Your Solution 
+console.log(); // Elzero School
+
+// Solution Must Be Dynamic And String May Change
+console.log(); // eLZERO WEB SCHOOl</code></pre>
+                <pre><code>// Include This Methods In Your Solution [slice, charAt]
+console.log(a.charAt(2).toUpperCase() + a.slice(3, 6)); // Zero
+
+// 8 H
+console.log(a[13].toUpperCase().repeat(8)); // HHHHHHHH
+
+// Return Array
+console.log(a.split(" ", 1)); // [Elzero]
+
+// Use Only "substr" Method + Template Literals In Your Solution
+console.log(`${a.substr(0, 6)} ${a.substr(11)}`); // Elzero School
+
+// Solution Must Be Dynamic And String May Change
+console.log(a[0].toLowerCase() + a.substring(1, a.length - 1).toUpperCase() 
+                           + a.substring(a.length - 1).toLowerCase()); // eLZERO WEB SCHOOl</code></pre>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 String Methods, Lecture Materials. All rights reserved.</p>
+        <p>Powered by: <a href="https://www.linkedin.com/in/saja-malek/">Saja Malek</a></p>
+    </footer>
+</body>
+</html>
